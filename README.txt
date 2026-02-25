@@ -1,22 +1,20 @@
-Echo Pink Intelligence — Personal Brand Website (Expanded)
+Echo Pink Intelligence — Flipbook Website (Single Page)
 
-PAGES
-- index.html (personal story homepage)
-- services.html
-- pricing.html (Costs)
-- contact.html
+WHAT THIS IS
+- A single-page website where each section is a "page" inside a flipbook.
+- No top tabs. Navigation is via buttons at the bottom (centered) + prev/next arrows.
+- Page flip animation triggers when moving between pages.
+
+FILES
+- index.html
 - styles.css
 - script.js
 
-RUN
-Open index.html in a browser.
+HOW TO RUN
+1) Unzip
+2) Open index.html
 
-DEPLOY
-- GitHub Pages: push files to repo root and enable Pages.
-- Netlify: drag-and-drop folder.
-- Cloudflare Pages: connect repo.
-
-NEXT QUICK EDITS
-- Replace placeholder contact email/phone in contact.html
-- Add real photos (action shots) and/or a logo
-- Connect form to Formspree or Google Forms
+CUSTOMIZE
+- Replace placeholder contact email/phone
+- Replace testimonial quotes with real ones
+- Add photos by inserting <img> tags into each page card area
