@@ -10,289 +10,133 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <a class="skip" href="#book">Skip to content</a>
-
+<body data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner">
-      <div class="brand" aria-label="Echo Pink Intelligence">
-        <span class="mark" aria-hidden="true"></span>
-        <span class="brand-text">
-          <span class="brand-name">Echo Pink Intelligence</span>
-          <span class="brand-tag">Liessa • Secure • Structured • Mission-Driven</span>
-        </span>
-      </div>
-    </div>
-  </header>
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Echo Pink Intelligence home">
+      <span class="mark" aria-hidden="true"></span>
+      <span>
+        <span class="brand-name">Echo Pink Intelligence</span>
+        <span class="brand-tag">Liessa • Secure • Structured • Mission-Driven</span>
+      </span>
+    </a>
 
-  <main class="wrap">
-    <section class="hero-top">
-      <h1>Secure Systems. Strategic Intelligence. Mission-Driven Leadership.</h1>
-      <p class="lead">Born in 2002. Raised in a military family. Driven by service. Built for impact.</p>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="bar" aria-hidden="true"></span>
+      <span class="bar" aria-hidden="true"></span>
+      <span class="bar" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a class="nav-link is-active" href="index.html">Home</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="pricing.html">Costs</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="kicker">Personal brand site • No holding-company branding on the front page</p>
+        <h1>Secure Systems. Strategic Intelligence. Mission-Driven Leadership.</h1>
+        <p class="lead">
+          Born in 2002. Raised in a military family. Driven by service. Built for impact.
+          I help nonprofits, tribal organizations, and mission-driven businesses build structured, secure digital systems.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="contact.html">Work With Me</a>
+          <a class="btn ghost" href="services.html">Explore Services</a>
+        </div>
+      </div>
     </section>
 
-    <!-- FLIPBOOK -->
-    <section id="book" class="book" aria-label="Flipbook content">
-      <div class="book-shell">
-        <div class="page-stack" aria-live="polite">
-          <!-- PAGE 1 -->
-          <article class="page is-active" data-title="Home">
-            <p class="kicker">Personal brand site • No holding-company branding on the front page</p>
-            <h2>Welcome</h2>
-            <p>
-              I help nonprofits, tribal organizations, and mission-driven businesses build structured,
-              secure digital systems rooted in discipline, heritage, and intelligence.
-            </p>
+    <section class="section">
+      <div class="wrap">
+        <h2>From Military Roots to Digital Intelligence</h2>
+        <p>
+          I was born into a military family where discipline, accountability, and mission-first thinking were part of everyday life.
+          That environment shaped how I lead and how I build systems.
+        </p>
+        <p>
+          I joined the United States Air Force because service matters to me. And if I’m honest — I secretly wanted the Space Force.
+          I’ve always been drawn to innovation, technology, and intelligence.
+        </p>
+        <p>
+          Intelligence isn’t just information. It’s patterns. Strategy. Protection.
+          That passion became Echo Pink Intelligence.
+        </p>
 
-            <div class="cards three">
-              <div class="card">
-                <h3>Secure setup</h3>
-                <p>Social + email foundations with access governance guidance so accounts don’t become chaos.</p>
-              </div>
-              <div class="card">
-                <h3>Websites</h3>
-                <p>Modern, mobile-ready sites for donors, volunteers, and community trust.</p>
-              </div>
-              <div class="card">
-                <h3>Apps & dashboards</h3>
-                <p>Privacy-aware portals for intake, resources, coordination, and reporting.</p>
-              </div>
-            </div>
+        <div class="divider"></div>
 
-            <div class="mini-cta">
-              <a class="btn primary" href="#" data-jump="5">Request a Quote</a>
-              <a class="btn ghost" href="#" data-jump="2">See Services</a>
-            </div>
-          </article>
-
-          <!-- PAGE 2 -->
-          <article class="page" data-title="Story">
-            <h2>From Military Roots to Digital Intelligence</h2>
-            <p>
-              I was born into a military family where discipline, accountability, and mission-first thinking
-              were part of everyday life. That environment shaped how I lead and how I build systems.
-            </p>
-            <p>
-              I joined the United States Air Force because service matters to me. And if I’m honest — I secretly
-              wanted the Space Force. I’ve always been drawn to innovation, technology, and intelligence.
-            </p>
-            <p>
-              Intelligence isn’t just information. It’s patterns. Strategy. Protection. That passion became Echo Pink Intelligence.
-            </p>
-
-            <div class="quote">
-              <p>“Security, structure, and mission alignment—so your online presence builds trust instead of risk.”</p>
-            </div>
-          </article>
-
-          <!-- PAGE 3 -->
-          <article class="page" data-title="Heritage">
-            <h2>Leadership Rooted in Heritage</h2>
-            <p>
-              As a Native American Air Force service member, I understand community trust, representation, and protection.
-              Technology without cultural awareness creates distance. Technology with leadership builds trust.
-            </p>
-
-            <div class="cards two">
-              <div class="card">
-                <h3>Culture + trust</h3>
-                <ul class="bullets">
-                  <li>Culturally aware representation</li>
-                  <li>Community-centered messaging</li>
-                  <li>Respect for privacy and safety</li>
-                </ul>
-              </div>
-              <div class="card">
-                <h3>Military discipline</h3>
-                <ul class="bullets">
-                  <li>Structured execution</li>
-                  <li>Documented workflows</li>
-                  <li>Clear scope control</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <!-- PAGE 4 -->
-          <article class="page" data-title="Services">
-            <h2>Services</h2>
-            <p class="muted">Choose a one-time launch or scale into websites, apps, and ongoing support.</p>
-
-            <div class="cards two">
-              <div class="card">
-                <h3>One-Time Digital Setup <span class="pill">$300–$500</span></h3>
-                <ul class="bullets">
-                  <li>Social profile setup/cleanup</li>
-                  <li>Email platform + newsletter template</li>
-                  <li>10 templates + 30-day content calendar</li>
-                  <li>Security & admin guidance</li>
-                </ul>
-              </div>
-              <div class="card">
-                <h3>Website Development <span class="pill">$800–$2,500</span></h3>
-                <ul class="bullets">
-                  <li>3–5 page mobile-ready site</li>
-                  <li>Donation/volunteer forms (optional)</li>
-                  <li>Basic SEO + baseline security</li>
-                  <li>Training + handoff</li>
-                </ul>
-              </div>
-              <div class="card">
-                <h3>App Development <span class="pill">$2,500–$7,500+</span></h3>
-                <ul class="bullets">
-                  <li>Secure portals/dashboards</li>
-                  <li>Role-based access</li>
-                  <li>Data + reporting</li>
-                  <li>Deployment support</li>
-                </ul>
-              </div>
-              <div class="card">
-                <h3>Crisis + Privacy Support</h3>
-                <ul class="bullets">
-                  <li>Trauma-informed messaging review</li>
-                  <li>Privacy-first posting guardrails</li>
-                  <li>Approval & escalation workflows</li>
-                  <li>Data protection language (HIPAA-style)</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <!-- PAGE 5 -->
-          <article class="page" data-title="Costs">
-            <h2>Costs</h2>
-            <p class="muted">Transparent ranges. Final quotes depend on scope, timeline, and privacy needs.</p>
-
-            <div class="price-grid">
-              <div class="price-card highlight">
-                <h3>One-Time Digital Setup</h3>
-                <p class="price">$300–$500</p>
-                <p class="muted">Best starting point for most organizations.</p>
-              </div>
-              <div class="price-card">
-                <h3>Website Development</h3>
-                <p class="price">$800–$2,500</p>
-                <p class="muted">Mobile-first, donor/volunteer ready.</p>
-              </div>
-              <div class="price-card">
-                <h3>App Development</h3>
-                <p class="price">$2,500–$7,500+</p>
-                <p class="muted">Portals, dashboards, workflows, reporting.</p>
-              </div>
-            </div>
-
-            <div class="cards two">
-              <div class="card">
-                <h3>Optional Monthly Support (Retainer)</h3>
-                <ul class="bullets">
-                  <li>Content support + scheduling</li>
-                  <li>Email campaign support</li>
-                  <li>Website updates & maintenance</li>
-                  <li>Monthly analytics report</li>
-                </ul>
-              </div>
-              <div class="card">
-                <h3>High-Sensitivity Add-ons</h3>
-                <ul class="bullets">
-                  <li>Privacy-first review process</li>
-                  <li>Access governance (who can post/approve)</li>
-                  <li>Crisis templates</li>
-                  <li>Survivor-safety messaging guardrails</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <!-- PAGE 6 -->
-          <article class="page" data-title="Contact">
-            <h2>Contact</h2>
-            <p class="muted">Tell me what you’re building. I’ll recommend a secure path forward.</p>
-
-            <div class="cards two">
-              <div class="card">
-                <h3>Request a quote</h3>
-                <form class="form" action="#" method="post" onsubmit="return EPI.handleForm(event);">
-                  <label>Organization name
-                    <input required name="org" type="text" placeholder="Wholeness Center" />
-                  </label>
-                  <label>Your name
-                    <input required name="name" type="text" placeholder="First Last" />
-                  </label>
-                  <label>Email
-                    <input required name="email" type="email" placeholder="name@email.com" />
-                  </label>
-                  <label>Service needed
-                    <select name="service">
-                      <option>One-time digital setup</option>
-                      <option>Website development</option>
-                      <option>App development</option>
-                      <option>Monthly support/retainer</option>
-                      <option>Crisis + privacy support</option>
-                    </select>
-                  </label>
-                  <label>Notes (deadlines, goals, risk level)
-                    <textarea name="notes" rows="4" placeholder="Tell me about your mission and what you need…"></textarea>
-                  </label>
-                  <button class="btn primary full" type="submit">Submit</button>
-                  <p class="small" id="formStatus" role="status" aria-live="polite"></p>
-                </form>
-              </div>
-
-              <div class="card">
-                <h3>Quick info</h3>
-                <ul class="bullets">
-                  <li>Service area: South Dakota (regional expansion)</li>
-                  <li>Specialty: high-trust organizations and sensitive populations</li>
-                  <li>Focus: IT + intelligence-minded digital systems</li>
-                </ul>
-                <div class="divider"></div>
-                <p class="small"><strong>Replace placeholders with real contact info:</strong></p>
-                <ul class="bullets">
-                  <li>Email: <strong>echo.pink@example.com</strong></li>
-                  <li>Phone: <strong>(555) 555-5555</strong></li>
-                  <li>Location: <strong>South Dakota</strong></li>
-                </ul>
-                <div class="divider"></div>
-                <p class="small">
-                  Privacy note: Do not submit survivor-identifying information via web forms.
-                  If you’re a shelter or advocacy center, request secure channels first.
-                </p>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <!-- Book controls -->
-        <div class="controls" aria-label="Flipbook navigation">
-          <div class="controls-row">
-            <button class="navbtn" type="button" data-action="prev" aria-label="Previous page">◀</button>
-
-            <div class="mid-controls">
-              <button class="pbtn" type="button" data-goto="0">Home</button>
-              <button class="pbtn" type="button" data-goto="1">Story</button>
-              <button class="pbtn" type="button" data-goto="2">Heritage</button>
-              <button class="pbtn" type="button" data-goto="3">Services</button>
-              <button class="pbtn" type="button" data-goto="4">Costs</button>
-              <button class="pbtn" type="button" data-goto="5">Contact</button>
-            </div>
-
-            <button class="navbtn" type="button" data-action="next" aria-label="Next page">▶</button>
+        <div class="grid three">
+          <div class="card">
+            <h3>Secure setup</h3>
+            <p>Social + email foundations with access governance guidance so accounts don’t become chaos.</p>
           </div>
+          <div class="card">
+            <h3>Websites that convert</h3>
+            <p>Modern, mobile-ready sites for donors, volunteers, and community trust.</p>
+          </div>
+          <div class="card">
+            <h3>Apps & dashboards</h3>
+            <p>Privacy-aware portals for intake, resources, coordination, and reporting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <p class="pager" aria-live="polite"><span id="pageLabel">Home</span> • Page <span id="pageNum">1</span> of <span id="pageTotal">6</span></p>
+    <section class="section alt">
+      <div class="wrap">
+        <h2>Leadership Rooted in Heritage</h2>
+        <p>
+          As a Native American Air Force service member, I understand community trust, representation, and protection.
+          Technology without cultural awareness creates distance. Technology with leadership builds trust.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Testimonials</h2>
+        <div class="grid two">
+          <div class="card">
+            <h3>Nonprofit partner</h3>
+            <p>“Liessa gave our organization structure and clarity we didn’t know we were missing.”</p>
+          </div>
+          <div class="card">
+            <h3>Community organization</h3>
+            <p>“Her discipline and intelligence mindset strengthened our digital presence immediately.”</p>
+          </div>
         </div>
 
+        <div class="divider"></div>
+
+        <div class="cta-row">
+          <a class="btn primary" href="pricing.html">See Costs</a>
+          <a class="btn ghost" href="contact.html">Request a Quote</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p class="fine"><strong>Echo Pink Intelligence</strong><br/>Personal brand site for Liessa — Native American leadership • U.S. Air Force discipline • IT & intelligence focus</p>
-      <p class="fine">© <span id="year"></span> Echo Pink Intelligence</p>
+  <div class="wrap footer-inner">
+    <div>
+      <p class="fine"><strong>Echo Pink Intelligence</strong><br/>
+      Personal brand site for Liessa — Native American leadership • U.S. Air Force discipline • IT & intelligence focus</p>
+      <p class="fine small">Privacy note: Do not submit survivor-identifying details via web forms. Request secure channels first.</p>
     </div>
-  </footer>
-
-  <script src="script.js"></script>
+    <div class="footer-links">
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Costs</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p class="fine">© <span id="year"></span> Echo Pink Intelligence</p>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
